@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="description" content="Valen – Premium Studio für Businessoptimierung und maßgeschneiderte Softwarelösungen. Web-Apps, KI-Systeme, Dashboards und Automatisierung aus Österreich.">
+<meta property="og:title" content="Valen – Businessoptimierung &amp; Software">
+<meta property="og:description" content="Wir entwickeln Web-Apps, KI-Systeme und Dashboards, die messbar Zeit, Geld und Klarheit zurückgeben.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.valen.at/">
+<link rel="canonical" href="https://www.valen.at/">
+<title>Valen — Premium-Studio für Business­optimierung &amp; Software</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="follow-orb" id="followOrb"></div>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 12 12" fill="none"><path d="M2 9L5 3L7 7L10 5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      Valen
+    </div>
+    <div class="nav-links">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#partnerschaft">Partnerschaft</a>
+      <a href="#plattform">Plattform</a>
+      <a href="#vision">Vision</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+    <button class="nav-cta" data-open-modal onclick="openModal()">Projekt anfragen</button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-panel" id="bubble-a"></div>
+  <div class="hero-panel b" id="bubble-b"></div>
+
+  <!-- Mountain scene -->
+  <div class="mountain-scene" aria-hidden="true">
+    <div class="mountain-sky"></div>
+    <div class="mist m1"></div>
+    <div class="mist m2"></div>
+    <div class="mist m3"></div>
+
+    <!-- Layer 1 — furthest, softest -->
+    <div class="mountain-layer l1" data-mtn="0.04" data-mouse="6">
+      <svg viewBox="0 0 1920 280" preserveAspectRatio="xMidYMax slice">
+        <path d="M0,220 L80,170 L150,200 L240,140 L320,180 L410,120 L490,165 L570,110 L660,150 L740,95 L830,140 L920,80 L1010,135 L1100,90 L1190,155 L1280,105 L1370,150 L1460,95 L1560,140 L1650,90 L1750,135 L1840,110 L1920,150 L1920,280 L0,280 Z" fill="oklch(0.90 0.025 256)"/>
+      </svg>
+    </div>
+
+    <!-- Layer 2 — mid range -->
+    <div class="mountain-layer l2" data-mtn="0.09" data-mouse="14">
+      <svg viewBox="0 0 1920 340" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="mg2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="oklch(0.82 0.035 256)"/>
+            <stop offset="100%" stop-color="oklch(0.86 0.028 256)"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,260 L60,210 L130,235 L220,150 L300,200 L380,110 L470,175 L560,75 L640,140 L720,50 L820,135 L900,80 L1000,160 L1080,85 L1180,155 L1260,95 L1360,170 L1440,90 L1540,150 L1620,70 L1720,130 L1820,95 L1920,140 L1920,340 L0,340 Z" fill="url(#mg2)"/>
+      </svg>
+    </div>
+
+    <!-- Layer 3 — front range, sharper -->
+    <div class="mountain-layer l3" data-mtn="0.16" data-mouse="22">
+      <svg viewBox="0 0 1920 380" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="mg3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="oklch(0.72 0.045 256)"/>
+            <stop offset="60%" stop-color="oklch(0.76 0.040 256)"/>
+            <stop offset="100%" stop-color="oklch(0.80 0.035 256)"/>
+          </linearGradient>
+          <linearGradient id="sn3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="oklch(0.97 0.010 256)"/>
+            <stop offset="100%" stop-color="oklch(0.92 0.020 256 / 0)"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,310 L90,250 L170,275 L280,150 L380,205 L470,90 L580,180 L680,40 L780,160 L860,90 L960,200 L1050,75 L1160,180 L1240,110 L1350,210 L1450,80 L1560,170 L1640,55 L1750,165 L1850,115 L1920,160 L1920,380 L0,380 Z" fill="url(#mg3)"/>
+        <!-- subtle snow caps on the tallest peaks -->
+        <path d="M660,65 L680,40 L700,70 L690,75 L685,68 L675,75 Z
+                 M760,180 L780,160 L800,185 L790,190 L785,184 L775,190 Z
+                 M1620,80 L1640,55 L1660,85 L1650,90 L1645,83 L1635,90 Z" fill="url(#sn3)" opacity="0.85"/>
+      </svg>
+    </div>
+
+    <!-- Layer 4 — foreground ridge -->
+    <div class="mountain-layer l4" data-mtn="0.26" data-mouse="32">
+      <svg viewBox="0 0 1920 260" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="mg4" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="oklch(0.58 0.055 256)"/>
+            <stop offset="100%" stop-color="oklch(0.66 0.050 256)"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,200 L120,150 L240,180 L360,110 L480,160 L600,80 L740,140 L860,70 L990,150 L1120,90 L1260,160 L1380,100 L1520,170 L1660,90 L1800,150 L1920,120 L1920,260 L0,260 Z" fill="url(#mg4)"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div id="heroContent" class="hero-content">
+    <div class="hero-eyebrow reveal d1"><span class="dot"></span>Premium Studio · Auswahl an Kunden</div>
+    <h1 class="reveal d2">
+      Wir bauen die&nbsp;Systeme,
+      <span class="it">an denen Unternehmen wachsen.</span>
+    </h1>
+    <p class="hero-sub reveal d3">
+      Valen ist ein Studio für Business­optimierung und maß­geschneiderte Software. Wir verkaufen keine Tools — wir entwickeln Web-Apps, KI-Systeme und Dashboards, die manuelle Arbeit ersetzen und messbar Zeit, Geld und Klarheit zurückgeben.
+    </p>
+    <div class="hero-cta reveal d4">
+      <button class="btn btn-primary" data-open-modal onclick="openModal()">
+        Projekt anfragen
+        <svg class="arrow" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7H11M11 7L7 3M11 7L7 11" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="btn btn-ghost" onclick="document.getElementById('leistungen').scrollIntoView({behavior:'smooth'})">
+        Wie wir arbeiten
+      </button>
+    </div>
+
+    <div class="hero-meta">
+      <div class="cell reveal d2">
+        <div class="k">Ø Effizienz­gewinn</div>
+        <div class="v"><span class="count" data-to="64" data-suffix="%">0%</span></div>
+        <div class="d">in den ersten 90 Tagen</div>
+      </div>
+      <div class="cell reveal d3">
+        <div class="k">Aktive Partner­schaften</div>
+        <div class="v"><span class="count" data-to="14" data-suffix="">0</span></div>
+        <div class="d">davon 9 seit über zwei Jahren</div>
+      </div>
+      <div class="cell reveal d4">
+        <div class="k">Time-to-Value</div>
+        <div class="v">~ <span class="count" data-to="6" data-suffix="">0</span> W</div>
+        <div class="d">vom Kickoff bis Produktion</div>
+      </div>
+      <div class="cell reveal d5">
+        <div class="k">Disziplinen</div>
+        <div class="v">4</div>
+        <div class="d">Strategie · Software · KI · Design</div>
+      </div>
+    </div>
+    </div><!-- /heroContent -->
+  </div>
+
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="line"></div>
+  </div>
+</section>
+
+<!-- ===== MANIFEST ===== -->
+<section class="manifest">
+  <div class="wrap">
+    <p data-words>
+      Wir verkaufen keine Software. <span class="dim">Wir verkaufen die Zeit, das Geld und die Klarheit, die ein Unternehmen zurückgewinnt, wenn die richtigen Systeme arbeiten.</span>
+    </p>
+    <div class="sig">— Valen Studio</div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <span>Web-Apps</span>
+    <span class="alt">KI-Systeme</span>
+    <span>Dashboards</span>
+    <span class="alt">Kunden­portale</span>
+    <span>Interne Tools</span>
+    <span class="alt">Automation</span>
+    <span>Web-Apps</span>
+    <span class="alt">KI-Systeme</span>
+    <span>Dashboards</span>
+    <span class="alt">Kunden­portale</span>
+    <span>Interne Tools</span>
+    <span class="alt">Automation</span>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="leistungen">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="pill reveal"><span class="num">01</span> Leistungen</div>
+        <h2 class="display reveal d1" style="margin-top:24px; max-width:18ch;">Vier Disziplinen.<br/>Ein Ergebnis.</h2>
+      </div>
+      <p class="lead reveal d2">Strategie, Software und KI sind bei uns kein Hand-off zwischen Agenturen. Wir analysieren, bauen und betreiben — als ein Team, das das Ganze versteht.</p>
+    </div>
+
+    <div class="svc-grid">
+      <!-- 01 Optimierung -->
+      <div class="svc-card reveal-scale">
+        <span class="svc-num">/ 01</span>
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <circle cx="11" cy="11" r="9" stroke="#1d1d1f" stroke-width="1.5"/>
+            <path d="M11 6V11L14 13" stroke="#1d1d1f" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Business­optimierung mit Substanz.</h3>
+        <p class="desc">Wir kartieren deine Wertschöpfung, messen jeden Schritt und decken systemisch auf, wo Zeit, Geld und Aufmerksamkeit verloren gehen.</p>
+        <ul>
+          <li><span>Prozess- &amp; Daten­audit</span><span class="k">Strategie</span></li>
+          <li><span>Engpass­analyse &amp; KPI-Modell</span><span class="k">Analyse</span></li>
+          <li><span>Automatisierungs-Roadmap</span><span class="k">Plan</span></li>
+        </ul>
+      </div>
+
+      <!-- 02 Custom Software -->
+      <div class="svc-card dark reveal-scale d1">
+        <span class="svc-num">/ 02</span>
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <path d="M7 7L3 11L7 15M15 7L19 11L15 15M13 5L9 17" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Custom Software, exakt zu­geschnitten.</h3>
+        <p class="desc">Web-Apps, interne Tools und Kundenportale — gebaut für deinen Workflow, nicht für den größten gemeinsamen Nenner.</p>
+        <ul>
+          <li><span>Web-Apps &amp; Portale</span><span class="k">Build</span></li>
+          <li><span>Schnittstellen &amp; APIs</span><span class="k">Integration</span></li>
+          <li><span>Migration aus Legacy-Stacks</span><span class="k">Modernisierung</span></li>
+        </ul>
+      </div>
+
+      <!-- 03 KI -->
+      <div class="svc-card dark reveal-scale">
+        <span class="svc-num">/ 03</span>
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <circle cx="11" cy="11" r="3" stroke="#fff" stroke-width="1.5"/>
+            <path d="M11 4V2M11 20V18M4 11H2M20 11H18M16 6L17.5 4.5M4.5 17.5L6 16M16 16L17.5 17.5M4.5 4.5L6 6" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>KI-Systeme, die wirklich&nbsp;arbeiten.</h3>
+        <p class="desc">Vom Klassifikator bis zum Sprach­assistenten — eingebettet in deine Daten, deine Prozesse, dein Frontend. Keine Demos. Produktion.</p>
+        <ul>
+          <li><span>Dokumenten-Verarbeitung</span><span class="k">Automation</span></li>
+          <li><span>Interne Agenten &amp; Copiloten</span><span class="k">Assistenz</span></li>
+          <li><span>Prognose- &amp; Bewertungs­modelle</span><span class="k">Modellierung</span></li>
+        </ul>
+      </div>
+
+      <!-- 04 Dashboards & Portale -->
+      <div class="svc-card reveal-scale d1">
+        <span class="svc-num">/ 04</span>
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" stroke="#1d1d1f" stroke-width="1.5"/>
+            <rect x="12" y="3" width="7" height="4" rx="1.5" stroke="#1d1d1f" stroke-width="1.5"/>
+            <rect x="3" y="12" width="7" height="7" rx="1.5" stroke="#1d1d1f" stroke-width="1.5"/>
+            <rect x="12" y="9" width="7" height="10" rx="1.5" stroke="#1d1d1f" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Dashboards &amp; Kunden­portale.</h3>
+        <p class="desc">Eine Oberfläche, die deinen Geschäfts­zustand auf einen Blick zeigt — und deinen Kunden ein Erlebnis bietet, das wirkt wie ein Produkt, nicht wie ein Login.</p>
+        <ul>
+          <li><span>Operative Cockpits</span><span class="k">Internal</span></li>
+          <li><span>Self-Service-Portale</span><span class="k">External</span></li>
+          <li><span>Reporting &amp; Analytics</span><span class="k">Insight</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARTNERSHIP ===== -->
+<section class="partner" id="partnerschaft">
+  <div class="wrap">
+    <div class="partner-head">
+      <div class="pill reveal"><span class="num">02</span> Partnerschaft</div>
+      <h2 class="display reveal d1">Kein Projekt.<br/>Eine Partner­schaft im Kreislauf.</h2>
+      <p class="lead reveal d2" style="margin-top:32px;">Wir glauben nicht an „Software ausliefern und gehen". Echte Optimierung ist ein laufender Zyklus — Analyse, Entwicklung und kontinuierliche Verbesserung greifen ineinander, solange dein Unternehmen sich verändert.</p>
+    </div>
+
+    <div class="cycle">
+      <div class="cycle-text">
+        <div class="phase active" data-phase="0">
+          <div class="ph-num">PHASE 01</div>
+          <div>
+            <h4>Analyse — den Hebel finden.</h4>
+            <div class="ph-desc">Ein Tag in deinem Unternehmen. Wir folgen den Daten, nicht den Folien. Am Ende steht eine schriftliche Diagnose und ein priorisierter Hebel — mit ehrlicher Einschätzung, ob sich eigene Software überhaupt lohnt.</div>
+          </div>
+          <div class="ph-toggle"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1V11M1 6H11" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        </div>
+
+        <div class="phase" data-phase="1">
+          <div class="ph-num">PHASE 02</div>
+          <div>
+            <h4>Entwicklung — sichtbar bauen.</h4>
+            <div class="ph-desc">Iterative Entwicklung mit wöchentlichen Demos in deinem echten Workflow. Du siehst, wie das System wächst — und korrigierst, bevor es teuer wird.</div>
+          </div>
+          <div class="ph-toggle"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1V11M1 6H11" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        </div>
+
+        <div class="phase" data-phase="2">
+          <div class="ph-num">PHASE 03</div>
+          <div>
+            <h4>Optimierung — laufend besser.</h4>
+            <div class="ph-desc">Software ist nie fertig. Wir messen, lernen mit dir und entwickeln das System weiter — quartals­weise, mit klaren Zielen und nachvollziehbarem ROI.</div>
+          </div>
+          <div class="ph-toggle"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1V11M1 6H11" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        </div>
+      </div>
+
+      <div class="cycle-visual reveal-scale">
+        <div class="ring"></div>
+        <div class="ring r2"></div>
+        <div class="ring r3"></div>
+        <div class="ring-node" id="n0" style="top:-7px; left:50%; transform:translateX(-50%);"></div>
+        <div class="ring-node" id="n1" style="bottom:7%; right:7%;"></div>
+        <div class="ring-node" id="n2" style="bottom:7%; left:7%;"></div>
+        <div class="ring-center">
+          <div>
+            <div class="l1" id="phase-label">Phase 01</div>
+            <div class="l2" id="phase-title">Analyse</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SHOWCASE ===== -->
+<section class="showcase" id="plattform">
+  <div class="wrap">
+    <div class="showcase-head">
+      <div class="pill reveal" style="display:inline-flex;"><span class="num">03</span> Plattform</div>
+      <h2 class="display reveal d1">So sieht eine maßgeschneiderte Lösung aus.</h2>
+      <p class="lead reveal d2">Ein Beispiel-Cockpit aus einem Projekt im Großhandel: ein einziges Interface ersetzt fünf Tabellen, drei Tools und zwei E-Mail-Verteiler.</p>
+    </div>
+
+    <div class="product-frame reveal-scale" id="product">
+      <div class="product-inner">
+        <aside class="pi-side">
+          <div class="pi-brand"><div class="m"></div> Werkstatt</div>
+          <div class="pi-search">⌘ Suchen…</div>
+          <div class="pi-list">
+            <div class="pi-item act"><span class="dot"></span> Übersicht</div>
+            <div class="pi-item"><span class="dot"></span> Aufträge</div>
+            <div class="pi-item"><span class="dot"></span> Disposition</div>
+            <div class="pi-item"><span class="dot"></span> Einkauf</div>
+            <div class="pi-item"><span class="dot"></span> Kunden</div>
+            <div class="pi-item"><span class="dot"></span> Reports</div>
+            <div class="pi-item"><span class="dot"></span> Einstellungen</div>
+          </div>
+        </aside>
+        <main class="pi-main">
+          <header class="pi-top">
+            <h5>Übersicht · Mai 2026</h5>
+            <div class="pi-chips">
+              <span class="pi-chip">7T</span>
+              <span class="pi-chip act">30T</span>
+              <span class="pi-chip">90T</span>
+            </div>
+          </header>
+          <div class="pi-kpis">
+            <div class="pi-kpi">
+              <div class="k">Durchlaufzeit</div>
+              <div class="v">2,4 T</div>
+              <div class="d">↓ 38%</div>
+            </div>
+            <div class="pi-kpi">
+              <div class="k">Auslastung</div>
+              <div class="v">81%</div>
+              <div class="d">↑ 12%</div>
+            </div>
+            <div class="pi-kpi">
+              <div class="k">Marge</div>
+              <div class="v">€ 184k</div>
+              <div class="d">↑ 9%</div>
+            </div>
+          </div>
+          <div class="pi-chart">
+            <div class="lab"><span>Aufträge / Tag</span><span>Mai</span></div>
+            <div class="grid"></div>
+            <svg viewBox="0 0 400 100" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="oklch(0.58 0.16 256)" stop-opacity=".25"/>
+                  <stop offset="100%" stop-color="oklch(0.58 0.16 256)" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0,72 C30,68 50,60 80,55 C110,50 130,62 160,52 C190,42 210,30 240,25 C270,20 300,32 330,22 C360,12 380,18 400,15 L400,100 L0,100 Z" fill="url(#g1)"/>
+              <path d="M0,72 C30,68 50,60 80,55 C110,50 130,62 160,52 C190,42 210,30 240,25 C270,20 300,32 330,22 C360,12 380,18 400,15" stroke="oklch(0.58 0.16 256)" stroke-width="1.4" fill="none"/>
+            </svg>
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VISION ===== -->
+<section class="vision" id="vision">
+  <div class="vision-pin">
+    <div class="vision-pin-inner">
+      <div class="vision-bg"></div>
+
+      <!-- Dark mountain silhouettes under Vision -->
+      <div class="vision-mountains" aria-hidden="true">
+        <div class="vm-layer b1" data-vmtn="0.05">
+          <svg viewBox="0 0 1920 240" preserveAspectRatio="xMidYMax slice">
+            <path d="M0,180 L100,140 L200,170 L320,90 L420,140 L520,70 L640,130 L760,60 L880,140 L1000,80 L1120,150 L1240,90 L1360,155 L1480,80 L1600,140 L1720,90 L1840,135 L1920,110 L1920,240 L0,240 Z" fill="oklch(0.18 0.025 256)"/>
+          </svg>
+        </div>
+        <div class="vm-layer b2" data-vmtn="0.10">
+          <svg viewBox="0 0 1920 220" preserveAspectRatio="xMidYMax slice">
+            <path d="M0,170 L120,110 L240,150 L360,60 L480,130 L600,40 L740,120 L860,30 L1000,130 L1120,55 L1260,140 L1400,60 L1540,135 L1680,55 L1820,125 L1920,90 L1920,220 L0,220 Z" fill="oklch(0.11 0.020 256)"/>
+          </svg>
+        </div>
+        <div class="vm-layer b3" data-vmtn="0.18">
+          <svg viewBox="0 0 1920 180" preserveAspectRatio="xMidYMax slice">
+            <path d="M0,140 L160,90 L320,130 L480,50 L640,120 L820,30 L1000,115 L1180,55 L1360,125 L1540,45 L1720,115 L1900,75 L1920,90 L1920,180 L0,180 Z" fill="oklch(0.06 0.015 256)"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="vision-layout">
+          <div class="vision-text">
+            <div class="pill reveal"><span class="num">04</span> Vision</div>
+            <h2 class="display reveal d1">Heute Software.<br/><span class="dim">Morgen eine Marke.</span></h2>
+            <p class="lead reveal d2">Valen soll mehr werden als ein Studio. Software ist unser Fundament — aber unser Weg führt zu eigenen Produkten in Software, KI und langfristig auch Hardware. Drei Horizonte, ein roter Faden: Werkzeuge, die spürbar besser sind als das, was es vorher gab.</p>
+          </div>
+
+          <div class="horizon" id="horizonStack">
+            <div class="h-cell" data-horizon="0">
+              <div>
+                <span class="h-year">Horizont I · 2024 → 2026</span>
+                <span class="h-now"><span class="d"></span> aktuell</span>
+              </div>
+              <h4>Software­studio.</h4>
+              <p>Maß­geschneiderte Lösungen für ausgewählte Partner­unternehmen. Wir bauen Substanz, sammeln Domänen­wissen und definieren unseren Standard für Handwerk und Design.</p>
+              <ul>
+                <li>Web-Apps</li><li>Dashboards</li><li>Portale</li><li>Automation</li>
+              </ul>
+            </div>
+
+            <div class="h-cell" data-horizon="1">
+              <div>
+                <span class="h-year">Horizont II · 2026 → 2028</span>
+              </div>
+              <h4>KI-gestützte Produkte.</h4>
+              <p>Aus wieder­kehrenden Mustern werden eigene Produkte: domänen­spezifische KI-Systeme und Plattformen, die wir lizenzieren — gebaut auf Erfahrung, nicht auf Hype.</p>
+              <ul>
+                <li>KI-Plattformen</li><li>Vertikale SaaS</li><li>Agenten</li>
+              </ul>
+            </div>
+
+            <div class="h-cell" data-horizon="2">
+              <div>
+                <span class="h-year">Horizont III · 2028 → 2032</span>
+              </div>
+              <h4>Software trifft Hardware.</h4>
+              <p>Wenn Software und KI ihren Platz gefunden haben, folgt das nächste Medium: Geräte, die genauso präzise gestaltet sind wie die Systeme darin. Software, Service und Objekt als ein Erlebnis.</p>
+              <ul>
+                <li>Devices</li><li>Edge-KI</li><li>Eigene Marke</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section class="stats" id="ergebnisse">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom: 0;">
+      <div>
+        <div class="pill reveal"><span class="num">05</span> Ergebnisse</div>
+        <h2 class="display reveal d1" style="margin-top:24px; max-width: 18ch;">Zahlen statt Versprechen.</h2>
+      </div>
+      <p class="lead reveal d2">Aus laufenden Partner­schaften der vergangenen 24 Monate. Konservativ gerechnet, von unseren Kunden gegen­gezeichnet.</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat reveal-scale">
+        <div class="v"><span class="count" data-to="64">0</span><span class="pct">%</span></div>
+        <div class="k">Weniger Bearbeitungszeit</div>
+        <div class="d">Mittlere Reduktion manueller Schritte über alle Projekte hinweg.</div>
+      </div>
+      <div class="stat reveal-scale d1">
+        <div class="v">€<span class="count" data-to="2.1" data-decimals="1">0</span>M</div>
+        <div class="k">Aktiv eingespart</div>
+        <div class="d">Personal- und Tool-Kosten unserer Kunden, summiert über 12 Monate.</div>
+      </div>
+      <div class="stat reveal-scale d2">
+        <div class="v"><span class="count" data-to="6">0</span>w</div>
+        <div class="k">Bis zum Live-System</div>
+        <div class="d">Im Schnitt vom ersten Workshop bis zur produktiven Software.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CASE ===== -->
+<section class="case">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:48px;">
+      <div>
+        <div class="pill reveal"><span class="num">06</span> Referenz</div>
+        <h2 class="display reveal d1" style="margin-top:24px; max-width:18ch;">Großhandel.<br/>Sechs Wochen.</h2>
+      </div>
+    </div>
+
+    <div class="case-card reveal-scale">
+      <div>
+        <p class="quote">Nach drei Wochen hatten wir, was unser ERP-Anbieter in zwei Jahren nicht geliefert hat. Nach sechs Wochen lief unsere komplette Disposition über das System."</p>
+        <div class="case-meta">
+          <div class="av"></div>
+          <div class="who">
+            <div class="n">Markus Lenz</div>
+            <div class="t">COO, Lenz &amp; Söhne Großhandel GmbH</div>
+          </div>
+        </div>
+      </div>
+      <div class="case-num">
+        <div class="cell">
+          <div class="v">−71%</div>
+          <div class="k">Manuelle Klicks</div>
+          <div class="d">pro Auftrag</div>
+        </div>
+        <div class="cell">
+          <div class="v">+34%</div>
+          <div class="k">Aufträge / Mitarbeiter</div>
+          <div class="d">bei gleicher Belegschaft</div>
+        </div>
+        <div class="cell">
+          <div class="v">4,2 T</div>
+          <div class="k">Ø Durchlaufzeit</div>
+          <div class="d">vorher: 9,1 T</div>
+        </div>
+        <div class="cell">
+          <div class="v">€ 240k</div>
+          <div class="k">Eingespart</div>
+          <div class="d">im ersten Jahr</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta" id="kontakt">
+  <div class="wrap">
+    <h2 class="reveal">
+      Lass uns deinen<br/>
+      <span class="it">teuersten Prozess</span><br/>
+      identifizieren.
+    </h2>
+    <p class="lead sub reveal d1">Ein kostenfreies 30-Minuten-Gespräch. Wir sagen dir ehrlich, ob sich eine eigene Software für dich lohnt — oder ob ein bestehendes Tool reicht. Beides ist eine gute Antwort.</p>
+    <div class="cta-actions reveal d2">
+      <button class="btn btn-primary" data-open-modal onclick="openModal()">
+        Projekt anfragen
+        <svg class="arrow" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7H11M11 7L7 3M11 7L7 11" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <a class="btn btn-ghost" href="#leistungen">Mehr erfahren</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <div class="brand"><div class="brand-mark"><svg viewBox="0 0 12 12" fill="none"><path d="M2 9L5 3L7 7L10 5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div> Valen</div>
+        <p>Premium Studio für Business­optimierung, maß­geschneiderte Software und KI. Auf dem Weg zur ikonischen Produkt­marke.</p>
+      </div>
+      <div>
+        <h6>Studio</h6>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#partnerschaft">Partnerschaft</a>
+        <a href="#plattform">Plattform</a>
+        <a href="#vision">Vision</a>
+      </div>
+      <div>
+        <h6>Kontakt</h6>
+        <a href="mailto:laurin@valen.at">laurin@valen.at</a>
+        <a href="tel:+436608155698">+43 660 8155698</a>
+        <a href="#">Österreich · Remote</a>
+      </div>
+      <div>
+        <h6>Rechtliches</h6>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2026 Valen Studio</span>
+      <span class="mono">Österreich · Auswahl von Partnern</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== PROJEKT-ANFRAGE MODAL ===== -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+
+    <button class="modal-close" id="modalClose" aria-label="Schließen" type="button" onclick="closeModal()">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 2L12 12M12 2L2 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+
+    <h2 class="modal-title" id="modalTitle">Erzähl uns von deinem Vorhaben.</h2>
+    <p class="modal-sub">Wir melden uns innerhalb von 24 Stunden mit einer ehrlichen Einschätzung.</p>
+
+    <form id="projectForm" novalidate>
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="f-name">Name</label>
+          <input type="text" id="f-name" name="name" required placeholder="Max Mustermann" autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label for="f-company">Unternehmen</label>
+          <input type="text" id="f-company" name="unternehmen" placeholder="Musterfirma GmbH" autocomplete="organization">
+        </div>
+        <div class="form-field full">
+          <label for="f-email">E-Mail</label>
+          <input type="email" id="f-email" name="email" required placeholder="max@musterfirma.de" autocomplete="email">
+        </div>
+        <div class="form-field full">
+          <label for="f-desc">Was möchtest du verbessern?</label>
+          <textarea id="f-desc" name="beschreibung" required rows="4" placeholder="Kurze Beschreibung deines aktuellen Problems oder Vorhabens…"></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary form-submit" id="formSubmit">
+        Anfrage senden
+        <svg class="arrow" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7H11M11 7L7 3M11 7L7 11" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </form>
+
+    <div class="form-success" id="formSuccess">
+      <svg width="52" height="52" viewBox="0 0 52 52" fill="none"><circle cx="26" cy="26" r="24" stroke="oklch(0.65 0.18 145)" stroke-width="1.5"/><path d="M16 26L22 32L36 18" stroke="oklch(0.65 0.18 145)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Danke — wir haben deine Anfrage erhalten.</h3>
+      <p>Wir melden uns innerhalb von 24 Stunden mit einer ehrlichen Einschätzung.</p>
+      <button class="btn btn-ghost" style="margin-top:4px;" type="button" id="successClose" onclick="closeModal()">Schließen</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
